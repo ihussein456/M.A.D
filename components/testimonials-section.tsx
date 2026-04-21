@@ -22,7 +22,13 @@ export function TestimonialsSection() {
           <div className="relative">
             <div className="bg-white border-4 border-black rounded-3xl py-8 md:py-14 px-6 md:px-8 md:pr-72 lg:pr-72">
               <div className="absolute -top-6 md:-top-8 left-6 md:left-8 w-12 h-12 md:w-16 md:h-16">
-
+                <Image
+                  src="/images/633b1c81e34cfb82b85454eb-quote-s.png"
+                  alt="Quote"
+                  width={64}
+                  height={64}
+                  className="w-full h-full"
+                />
               </div>
 
               <div className="md:max-w-[65%]">
