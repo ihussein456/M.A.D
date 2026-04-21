@@ -77,24 +77,11 @@ export function Footer() {
                 </li>
                 <li>
                   <a href="#" className="hover:text-white transition-colors">
-                    About
-                  </a>
-                </li>
-                <li>
-                  <a href="#" className="hover:text-white transition-colors">
                     Contact
                   </a>
                 </li>
-                <li>
-                  <a href="#" className="hover:text-white transition-colors">
-                    Portfolio
-                  </a>
-                </li>
-                <li>
-                  <a href="#" className="hover:text-white transition-colors">
-                    Single Project
-                  </a>
-                </li>
+
+
               </ul>
             </div>
 
