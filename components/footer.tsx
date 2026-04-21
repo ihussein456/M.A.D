@@ -17,16 +17,7 @@ export function Footer() {
                   <h3 className="text-xl md:text-2xl font-bold text-black">Subscribe to my newsletter</h3>
                 </div>
 
-                <div className="relative w-full md:w-auto md:min-w-[400px] lg:min-w-[480px]">
-                  <Input
-                    type="email"
-                    placeholder="Enter your email address"
-                    className="border-4 border-black rounded-xl px-4 md:px-6 h-14 md:h-16 pr-32 md:pr-44 text-base md:text-lg placeholder:text-gray-500"
-                  />
-                  <Button className="absolute right-2 top-2 bottom-2 bg-black text-white hover:bg-black/90 rounded-[10px] px-6 md:px-10 text-sm md:text-base font-semibold whitespace-nowrap h-auto">
-                    Subscribe
-                  </Button>
-                </div>
+
               </div>
             </div>
           </div>
