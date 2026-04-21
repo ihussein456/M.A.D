@@ -67,23 +67,7 @@ export function Footer() {
               </div>
             </div>
 
-            <div>
-              <h3 className="font-bold mb-4">Pages</h3>
-              <ul className="space-y-2 text-gray-400 text-sm">
-                <li>
-                  <a href="#" className="hover:text-white transition-colors">
-                    Home
-                  </a>
-                </li>
-                <li>
-                  <a href="#" className="hover:text-white transition-colors">
-                    Contact
-                  </a>
-                </li>
 
-
-              </ul>
-            </div>
 
 
 
