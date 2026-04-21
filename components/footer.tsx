@@ -12,13 +12,7 @@ export function Footer() {
             <div className="flex flex-col md:flex-row items-center gap-4 md:gap-6">
 
 
-              <div className="w-full flex-1 bg-white border-4 border-black rounded-3xl py-4 px-4 md:py-6 md:px-8 flex flex-col md:flex-row items-center gap-4 md:gap-6">
-                <div className="flex-1 text-center md:text-left">
-                  <h3 className="text-xl md:text-2xl font-bold text-black">Subscribe to my newsletter</h3>
-                </div>
 
-
-              </div>
             </div>
           </div>
 
