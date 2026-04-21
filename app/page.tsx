@@ -13,7 +13,6 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-[#FFFFFF]">
       <HeroSection />
-      <LogoMarquee />
       <ServicesSection />
       <TestimonialsSection />
       <Footer />
