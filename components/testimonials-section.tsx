@@ -31,7 +31,7 @@ export function TestimonialsSection() {
                 />
               </div>
 
-              <div className="md:max-w-[65%]">
+              <div className="md:max-w-[100%]">
                 <p className="text-sm md:text-base lg:text-lg mb-6 leading-relaxed">
                   Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
                   dolore magna aliqua. Ut enim ad minim et minim quis nostrud exercitation ullamco laboris.
