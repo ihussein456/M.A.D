@@ -20,7 +20,6 @@ export default function Home() {
       <PortfolioSection />
       <ExperienceSection />
       <TestimonialsSection />
-      <ArticlesSection />
       <Footer />
     </main>
   )
