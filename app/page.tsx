@@ -15,8 +15,6 @@ export default function Home() {
       <HeroSection />
       <LogoMarquee />
       <ServicesSection />
-      <AboutSection />
-      <ExperienceSection />
       <TestimonialsSection />
       <Footer />
     </main>
