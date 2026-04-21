@@ -10,15 +10,7 @@ export function Footer() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-12 md:mb-16 relative">
             <div className="flex flex-col md:flex-row items-center gap-4 md:gap-6">
-              <div className="w-24 h-24 md:w-36 md:h-36 rounded-full flex items-center justify-center flex-shrink-0 relative">
-                <Image
-                  src="/images/newsletter-icon.png"
-                  alt="Newsletter"
-                  width={180}
-                  height={180}
-                  className="object-cover"
-                />
-              </div>
+
 
               <div className="w-full flex-1 bg-white border-4 border-black rounded-3xl py-4 px-4 md:py-6 md:px-8 flex flex-col md:flex-row items-center gap-4 md:gap-6">
                 <div className="flex-1 text-center md:text-left">
