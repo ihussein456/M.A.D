@@ -45,12 +45,7 @@ export function TestimonialsSection() {
             </div>
 
             <div className="absolute -right-20 top-1/2 -translate-y-1/2 w-[440px] h-[440px] rounded-full overflow-hidden hidden lg:block">
-              <Image
-                src="/images/633b277fc2e3697bb14c6a4f-frances.png"
-                alt="Client testimonial"
-                fill
-                className="object-cover"
-              />
+
             </div>
           </div>
         </div>
