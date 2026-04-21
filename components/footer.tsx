@@ -98,41 +98,7 @@ export function Footer() {
               </ul>
             </div>
 
-            <div>
-              <h3 className="font-bold mb-4">Utility Pages</h3>
-              <ul className="space-y-2 text-gray-400 text-sm">
-                <li>
-                  <a href="#" className="hover:text-white transition-colors">
-                    Style Guide
-                  </a>
-                </li>
-                <li>
-                  <a href="#" className="hover:text-white transition-colors">
-                    Start Here
-                  </a>
-                </li>
-                <li>
-                  <a href="#" className="hover:text-white transition-colors">
-                    404 Not Found
-                  </a>
-                </li>
-                <li>
-                  <a href="#" className="hover:text-white transition-colors">
-                    Password protected
-                  </a>
-                </li>
-                <li>
-                  <a href="#" className="hover:text-white transition-colors">
-                    Licenses
-                  </a>
-                </li>
-                <li>
-                  <a href="#" className="hover:text-white transition-colors">
-                    Changelog
-                  </a>
-                </li>
-              </ul>
-            </div>
+
 
             <div>
               <h3 className="font-bold mb-4">Contact us</h3>
@@ -140,13 +106,13 @@ export function Footer() {
                 <li className="flex items-center gap-2">
                   <Mail className="w-4 h-4" />
                   <a href="mailto:hello@john.com" className="hover:text-white transition-colors">
-                    nikhil@helpinggeeks.com
+                    waffle.tutoring@gmail.com
                   </a>
                 </li>
                 <li className="flex items-center gap-2">
                   <Phone className="w-4 h-4" />
                   <a href="tel:246234-4643" className="hover:text-white transition-colors">
-                    +91-9000057810
+                    +447878131815
                   </a>
                 </li>
               </ul>
