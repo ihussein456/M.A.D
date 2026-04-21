@@ -17,7 +17,6 @@ export default function Home() {
       <LogoMarquee />
       <ServicesSection />
       <AboutSection />
-      <PortfolioSection />
       <ExperienceSection />
       <TestimonialsSection />
       <Footer />
